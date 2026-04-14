@@ -1,0 +1,21 @@
+[app]
+debug = False
+use_sqlite_db = False   # set True to use SQLite for local dev
+
+[database]
+password = your_db_password
+user = your_db_user
+host = localhost
+port = 5432
+db_name = sirenspotter
+
+[sirenbot]
+# Get a bot token from @BotFather on Telegram
+token = your_telegram_bot_token
+
+# Google Maps API key — needs Geocoding API + Directions API enabled
+map_api = your_google_maps_api_key
+
+[proxy]
+username =
+password =

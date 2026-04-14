@@ -1,0 +1,5 @@
+django
+django-extensions
+python-telegram-bot>=20.0
+requests
+
